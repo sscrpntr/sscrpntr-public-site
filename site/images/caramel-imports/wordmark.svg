@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 48" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">CARAMELimports</title>
+  <desc id="logo-description">Dos franjas diagonales verde bosque y marrón chocolate junto al nombre CARAMELimports.</desc>
+  <path fill="#124331" d="M14 5h10l-8 38H6z"/>
+  <path fill="#4A2D1B" d="M31 5h10l-8 38H23z"/>
+  <text x="54" y="34" font-family="Inter, Arial, sans-serif" font-size="30" letter-spacing="-1.15" fill="#124331"><tspan font-weight="700">CAR</tspan><tspan font-weight="400">AMEL</tspan><tspan font-style="italic" fill="#4A2D1B">imports</tspan></text>
+</svg>
